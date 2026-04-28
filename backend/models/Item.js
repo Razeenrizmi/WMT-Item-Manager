@@ -27,9 +27,9 @@ const itemSchema = new mongoose.Schema(
       default: "",
       trim: true,
     },
-    bracodeNumber: {
+    barcodeNumber: {
       type: String,
-      required: [true, "Category is required"],
+      required: [true, "Barcode is required"],
       trim: true,
     },
   },
